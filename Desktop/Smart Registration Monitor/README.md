@@ -169,13 +169,5 @@ This project is licensed under the MIT License - see the LICENSE.md file for det
 
 
 
-🙏 Acknowledgments
-OpenCV community for facial recognition libraries
-
-Django framework for robust backend
-
-React team for frontend components
-
-Contributors and testers
 
 
