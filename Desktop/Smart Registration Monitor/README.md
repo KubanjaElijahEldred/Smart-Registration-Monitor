@@ -167,14 +167,7 @@ Open Pull Request
 📝 License
 This project is licensed under the MIT License - see the LICENSE.md file for details.
 
-🆘 Support
-For support and questions:
 
-📧 Email: support@smartregistration.edu
-
-💬 Discord: Join our community
-
-🐛 Issues: GitHub Issues
 
 🙏 Acknowledgments
 OpenCV community for facial recognition libraries
