@@ -167,22 +167,9 @@ Open Pull Request
 📝 License
 This project is licensed under the MIT License - see the LICENSE.md file for details.
 
-🆘 Support
-For support and questions:
+feel free to ask any qustions
 
-📧 Email: support@smartregistration.edu
 
-💬 Discord: Join our community
 
-🐛 Issues: GitHub Issues
-
-🙏 Acknowledgments
-OpenCV community for facial recognition libraries
-
-Django framework for robust backend
-
-React team for frontend components
-
-Contributors and testers
 
 
