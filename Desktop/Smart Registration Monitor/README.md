@@ -167,7 +167,7 @@ Open Pull Request
 📝 License
 This project is licensed under the MIT License - see the LICENSE.md file for details.
 
-any question feel free to ask
+feel free to ask any qustions
 
 
 
